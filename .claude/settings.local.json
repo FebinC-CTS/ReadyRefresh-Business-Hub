@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"c:\\\\Users\\\\2402013\\\\Downloads\\\\ready-refresh-dashbaord\\\\ready-refresh-dashboard\"; Get-ChildItem | Where-Object {$_.Name -ne 'node_modules'})"
+    ]
+  }
+}
